@@ -1,4 +1,3 @@
-## Hi there 👋
 ## About me 👋
 ## Perfecto me 👋
 ## Githuber me 👋
